@@ -1,0 +1,6 @@
+Build a to-do list with add, done and delete.
+Save tasks in localStorage so they stay after refresh.
+Use only HTML, CSS and JavaScript. No libraries.
+Use relative paths for the CSS and JS files.
+Include a README with run instructions.
+List the files you changed.
